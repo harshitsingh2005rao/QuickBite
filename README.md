@@ -80,11 +80,6 @@ QuickBite is a highly-interactive, beautifully animated application engineered t
 - 📱 Ensured mobile-first design with seamless cross-device compatibility  
 
 ---
-
-### 📸 Media Contributor  
-**Harshit Singh**
-- Contributed food imagery used within the application  
-
 <div align="center">
   <sub>Built with ❤️ by Yashu693 and Team</sub>
 </div>
